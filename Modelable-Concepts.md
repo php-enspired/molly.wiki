@@ -16,7 +16,7 @@ Note that none of these concepts are exclusive.  Any given property might be rea
 
   Some modelables, such as pure value objects, might include all properties in this definition (i.e., instances with the same values are considered to be the same); others might have no identifiable properties at all (i.e., every instance would be considered unique, even if they had all the same values).
 
-  Identifiable properties can be thought of in RDBMS terms as "primary keys."  Note, however, that this is not their primary (much less, their sole) purpose.  In particular, there is a tendency to make a database table's primary key a serial integer — identifiable properties should be "natural."
+  Identifiable properties can be thought of in RDBMS terms as "primary keys."  Note, however, that the database is not their primary (no pun intended) purpose.  In particular, there is a tendency to make a database table's primary key a serial integer — identifiable properties should be "natural."
 
 ---
 
